@@ -1,0 +1,4 @@
+app/sigivest_apis/
+app/google/
+app/.env
+app/__pycache__/
