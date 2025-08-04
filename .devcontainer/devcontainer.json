@@ -19,7 +19,9 @@
 
 	"runArgs": [
         // Use the network stack of the host machine
-        "--net=host"
+        "--net=host",
+		"--mount",
+		"type=bind,source=../round2,target=/openei_data"
     ]
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
